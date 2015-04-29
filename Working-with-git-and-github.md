@@ -19,7 +19,16 @@ GIT may already be on your computer. If it is not, obtain and install it as foll
 
 Follow standard install and configuration instructions, e.g., at [http://git-scm.com/book/en/v2/Getting-Started-Installing-Git], and [http://git-scm.com/book/en/v2/Getting-Started-Git-Basics]. Also check out [my git cheat-sheet](https://github.com/duncombe/my_git_cheat-sheet). 
 
-Some things you will need to do right away is to be sure that GIT knows about the proxy server, and to set your user name and email address. From the git shell enter these commands:
+Some things you will need to do right away is to be sure that GIT knows about the proxy server, and to set your user name and email address. 
+
+From the git shell, use these commands to inform Git of your email address and name:
+
+```
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+```
+
+For the proxy, enter these commands:
 
 ```
 git config --global http.proxy http://proxyuser:proxypwd@proxy.server.com:8080
@@ -38,9 +47,3 @@ git config --global --unset http.proxy
 git config --global --unset https.proxy
 ```  
 
-Use these commands to inform Git of your email address and name:
-
-```
-git config --global user.name "John Doe"
-git config --global user.email johndoe@example.com
-```
