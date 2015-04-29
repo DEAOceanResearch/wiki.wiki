@@ -13,7 +13,7 @@ GIT may already be on your computer. If it is not, obtain and install it as foll
     Download and install from [http://git-scm.com/download/mac]  ; or as part of the GitHub for Mac tool, at [http://mac.github.com].  
 
 3. Windows  
-    Download and install from [http://git-scm.com/download/win]. More information on this version is at [http://msysgit.github.io/]. Or install GIT as part of the GitHub for Windows tool, at [http://windows.github.com/]. 
+    Download and install Git For Windows from [http://git-scm.com/download/win]. More information on this version is at [http://msysgit.github.io/]. Or install GIT as part of the GitHub for Windows tool, at [http://windows.github.com/]. 
 
 ## Configuration
 
