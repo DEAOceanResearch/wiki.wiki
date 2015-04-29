@@ -2,7 +2,7 @@
 
 ##Installation
 
-GIT may already be on your computer. If it is not obtain and install it as follows depending on your operating system:  
+GIT may already be on your computer. If it is not, obtain and install it as follows, depending on your operating system:  
 
 1. Linux  
    - RedHat/Fedora/CentOS - `sudo yum install git`  
@@ -17,4 +17,30 @@ GIT may already be on your computer. If it is not obtain and install it as follo
 
 ## Configuration
 
-Follow standard install and configuration instructions, e.g., at [http://git-scm.com/book/en/v2/Getting-Started-Installing-Git], and check out 
+Follow standard install and configuration instructions, e.g., at [http://git-scm.com/book/en/v2/Getting-Started-Installing-Git], and [http://git-scm.com/book/en/v2/Getting-Started-Git-Basics]. Also check out [my git cheat-sheet](https://github.com/duncombe/my_git_cheat-sheet). 
+
+Some things you will need to do right away is to be sure that GIT knows about the proxy server, and to set your user name and email address. From the git shell enter these commands:
+
+```
+git config --global http.proxy http://proxyuser:proxypwd@proxy.server.com:8080
+git config --global https.proxy https://proxyuser:proxypwd@proxy.server.com:8080
+```
+
+- change `proxyuser` to your proxy user   
+- change `proxypwd` to your proxy password   
+- leave out `proxyuser:proxypwd@` if you don't have to enter a user and password for your proxy server
+- change proxy.server.com to the URL of your proxy server   
+- change 8080 to the proxy port configured on your proxy server   
+
+If you decide at any time to reset this proxy and work without (no proxy) use these commands:
+```
+git config --global --unset http.proxy
+git config --global --unset https.proxy
+```  
+
+Use these commands to inform Git of your email address and name:
+
+```
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+```
