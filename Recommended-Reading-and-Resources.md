@@ -7,3 +7,5 @@
     a. [Data Format Conversion Tools](http://library.oceanteacher.org/OTMediawiki/index.php/Data_Format_Conversion_Tools)
 1. http://ioc-unesco.org/index.php?option=com_oe&task=viewDocumentRecord&docID=10022
 1. http://www.oceandatastandards.org/
+1. 
+http://www.oceanobs09.net/proceedings/cwp/de_La_Beaujardiere-OceanObs09.cwp.22.pdf
