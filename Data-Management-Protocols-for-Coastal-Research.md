@@ -11,7 +11,10 @@ Each photo must be tagged with the time and position (date, time, latitude and l
 Photos are uploaded to the server.
 
 Each photo is assigned a UUID. 
+
 Each set of photos is assigned a group UUID, and a record created linking individual UUIDs to the group ID. 
+
+Metadata tagged with UUIDs are added to catalogue.  
 
 ### Registry 
 
