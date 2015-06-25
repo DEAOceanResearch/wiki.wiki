@@ -10,14 +10,14 @@ GIT may already be on your computer. If it is not, obtain and install it as foll
    - Ubuntu/Debian - `sudo apt-get install git`  
 
 2. **Mac**  
-    Download and install from [http://git-scm.com/download/mac]  ; or as part of the GitHub for Mac tool, at [http://mac.github.com].  
+    Download and install from [http://git-scm.com/download/mac](http://git-scm.com/download/mac)  ; or as part of the GitHub for Mac tool, at [http://mac.github.com](http://mac.github.com).  
 
 3. **Windows**    
-    Download and install Git For Windows from [http://git-scm.com/download/win]. More information on this version is at [http://msysgit.github.io/]. Or install GIT as part of the GitHub for Windows tool, at [http://windows.github.com/]. 
+    Download and install Git For Windows from [http://git-scm.com/download/win](http://git-scm.com/download/win). More information on this version is at [http://msysgit.github.io/](http://msysgit.github.io/). Or install GIT as part of the GitHub for Windows tool, at [http://windows.github.com/](http://windows.github.com/). 
 
 ## Configuration
 
-Follow standard install and configuration instructions, e.g., at [http://git-scm.com/book/en/v2/Getting-Started-Installing-Git], and [http://git-scm.com/book/en/v2/Getting-Started-Git-Basics]. Also check out [my git cheat-sheet](https://github.com/duncombe/my_git_cheat-sheet). 
+Follow standard install and configuration instructions, e.g., at http://git-scm.com/book/en/v2/Getting-Started-Installing-Git, and http://git-scm.com/book/en/v2/Getting-Started-Git-Basics. Also check out [my git cheat-sheet](https://github.com/duncombe/my_git_cheat-sheet). 
 
 Some things you will need to do right away is to be sure that GIT knows about the proxy server, and to set your user name and email address. 
 
@@ -46,4 +46,3 @@ If you decide at any time to reset this proxy and work without (no proxy) use th
 git config --global --unset http.proxy
 git config --global --unset https.proxy
 ```  
-
