@@ -10,3 +10,4 @@
 1. http://www.oceandatastandards.org/
 1. 
 http://www.oceanobs09.net/proceedings/cwp/de_La_Beaujardiere-OceanObs09.cwp.22.pdf
+1. IOC has many documents, accesssible [here](http://www.iode.org/index.php?option=com_oe&task=viewDoclistRecord&doclistID=9)
