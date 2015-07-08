@@ -1,0 +1,8 @@
+# Databse Management Suggestions
+
+In trying to decide which, what , why, how about the software to be deployed, many people and organizations have had to go thropugh the same process in deciding. Here are some thoughts.
+
+1.  [CKAN as research data repository](https://lists.okfn.org/pipermail/ckan4rdm/2013-October/000029.html) and links in the thread
+
+
+
