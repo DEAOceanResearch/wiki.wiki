@@ -1,4 +1,4 @@
-# Databse Management Suggestions
+# Database Management Suggestions
 
 In trying to decide which, what , why, how about the software to be deployed, many people and organizations have had to go thropugh the same process in deciding. Here are some thoughts.
 
