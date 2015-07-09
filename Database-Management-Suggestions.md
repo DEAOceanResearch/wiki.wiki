@@ -6,6 +6,6 @@ In trying to decide which, what , why, how about the software to be deployed, ma
 2. See this entry and comments in gis.stackexchange: http://gis.stackexchange.com/questions/150922/expose-ckan-datasets-by-csw-server
 2. Testing CKAN api on data.gov for search access and use of OPeNDAP endpoints.  
 3. PyCSW integration in CKAN for data.gov http://pycsw.org/publications/foss4g2014/#/
-
+3. https://ckanext-spatial.readthedocs.org/en/latest/
 
 
