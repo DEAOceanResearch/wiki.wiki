@@ -9,5 +9,5 @@ In trying to decide which, what , why, how about the software to be deployed, ma
 3. https://ckanext-spatial.readthedocs.org/en/latest/ 
 3. http://www.digitalgov.gov/resources/how-to-get-your-open-data-on-data-gov/
 4. Useful resource: [OSGeo-Live](http://live.osgeo.org/en/index.html) is a self-contained bootable DVD, USB thumb drive or Virtual Machine based on Lubuntu, that allows you to try a wide variety of open source geospatial software without installing anything. It is composed entirely of free software, allowing it to be freely distributed, duplicated and passed around.
-
+5. Here is a compliance checker from JPL/PODAAC (http://podaac-uat.jpl.nasa.gov/mcc/).
 
