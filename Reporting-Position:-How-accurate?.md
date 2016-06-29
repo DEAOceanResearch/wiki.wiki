@@ -10,4 +10,6 @@ A more rigorous way of determining that this is the right number of decimals to 
 | Degrees and decimal minutes | 12<sup> o</sup> 34.945 ' |  12 <sup>o</sup> 34.945 &plusmn; 0.002 ' |
 | Decimal degrees | 12.58242<sup> o</sup> | 12.58242 &plusmn; 0.00003 <sup>o</sup> |
 
+Note that this is true for any Latitude. However the distance between lines of Longitude varies, depending on the Latitude you are at. 
+
 
